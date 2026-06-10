@@ -11,7 +11,7 @@ AI engineer.
 
 ---
 
-## about
+## About
 
 I work at the intersection of AI, developer tooling, and security. The part I care about is the 90% after the demo — evals, observability, auth, the loops real users actually live inside.
 
