@@ -2,8 +2,8 @@
 
 # Hanish Saini
 
-AI engineer. I build things that work past the demo —  
-agent infrastructure, developer tooling, compliance automation.
+AI engineer.
+
 
 [![Email](https://img.shields.io/badge/hanishsaini958@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=555555)](mailto:hanishsaini958@gmail.com)
 
