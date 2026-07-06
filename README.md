@@ -13,7 +13,7 @@
 
 ---
 
-## projects
+## Projects
 
 **[CodeLore](https://github.com/Hanishsaini/codelore)** `pip install codelore`
 RAG library. Hybrid search: BM25 + sqlite-vec + reciprocal rank fusion. Multi-provider LLM pipeline. 38-test hermetic suite.
